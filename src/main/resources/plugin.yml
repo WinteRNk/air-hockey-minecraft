@@ -1,0 +1,13 @@
+name: AirHockey
+version: '2.0.1'
+main: dev.icearcade.AirHockeyPlugin
+api-version: '26.2'
+commands:
+  airhockey:
+    description: Juega al air hockey
+    usage: /airhockey ayuda
+permissions:
+  airhockey.admin:
+    description: Permite crear, listar y retirar mesas.
+    default: op
+
